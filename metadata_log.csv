@@ -1,0 +1,7 @@
+dataset_code,product_and_id,version,bbox_lon_lat,time_period,download_date,drive_filename,qc_notes
+D2,TPXO9 / FES2022 (pyTMD),-,118-121 E; 2-5 N,-,-,-,Pasut model di Celah Sibutu & Laut Sulawesi barat
+D6,CMEMS GLORYS12 (GLOBAL_MULTIYEAR_PHY_001_030),-,118-121 E; 2-5 N,-,-,-,Profil 3D suhu salinitas arus stratifikasi N2
+D7,ERA5 (reanalysis-era5-single-levels),-,118-121 E; 2-5 N,-,-,-,Angin permukaan u10 v10 curl & Ekman pumping
+D8,BATNAS / GEBCO,-,118-121 E; 2-5 N,-,-,-,Kedalaman & kemiringan dasar Celah Sibutu
+D9,Argo / World Ocean Database,-,118-121 E; 2-5 N,-,-,-,Profil T/S in-situ validasi N2
+IMG,Sentinel-1 SAR / MODIS sunglint,-,118-121 E; 2-5 N,-,-,-,Jarak antar-paket gelombang & arah rambat
